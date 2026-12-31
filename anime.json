@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T00:01:05.857Z",
+  "updatedAt": "2026-12-31T00:14:36.953Z",
   "source": "Bangumi (api.bgm.tv) + Bilibili (api.bilibili.com) + Tencent Video (pbaccess.video.qq.com)",
   "note": "Bangumi 提供评分/收藏/排名/标签/封面；B站提供真实播放量/弹幕/追番数（17/30 部为B站真实数据）；腾讯视频热搜匹配 5 部；社媒/短视频/飙升/趋势为模拟数据。",
   "list": [
@@ -19,22 +19,22 @@
       "copyrightRisk": "medium",
       "copyrightNote": "B站热门番剧，剪辑时建议控制单段素材在 30 秒内并加入个人解说/混剪。",
       "heatIndex": 99,
-      "rankChange": 1,
-      "surge24h": 41,
-      "surge6h": 12,
+      "rankChange": 2,
+      "surge24h": 10,
+      "surge6h": 22,
       "surgeReason": "B站热播榜在榜，播放量与讨论度持续走高",
       "tags": [
         "剧情"
       ],
       "qualitySource": "全 12 话，B站 1080P",
       "metrics": {
-        "plays": 103120,
+        "plays": 103133,
         "playGrowth": 1031,
         "danmaku": 567,
         "socialPosts": 136,
         "socialViews": 516,
         "shortViews": 309,
-        "shortGrowth": 24,
+        "shortGrowth": 26,
         "sameMusic": 27,
         "score": 9.7,
         "scoreUsers": 24,
@@ -64,27 +64,27 @@
         {
           "ep": 1,
           "title": "第1话",
-          "heat": 83
+          "heat": 72
         },
         {
           "ep": 2,
           "title": "第2话",
-          "heat": 74
+          "heat": 85
         },
         {
           "ep": 3,
           "title": "第3话",
-          "heat": 91
+          "heat": 89
         },
         {
           "ep": 4,
           "title": "第4话",
-          "heat": 81
+          "heat": 74
         },
         {
           "ep": 5,
           "title": "第5话",
-          "heat": 70
+          "heat": 71
         },
         {
           "ep": 6,
@@ -94,66 +94,66 @@
         {
           "ep": 7,
           "title": "第7话",
-          "heat": 70
+          "heat": 71
         },
         {
           "ep": 8,
           "title": "第8话",
-          "heat": 76
+          "heat": 93
         },
         {
           "ep": 9,
           "title": "第9话",
-          "heat": 81
+          "heat": 73
         },
         {
           "ep": 10,
           "title": "第10话",
-          "heat": 79
+          "heat": 92
         },
         {
           "ep": 11,
           "title": "第11话",
-          "heat": 89
+          "heat": 83
         },
         {
           "ep": 12,
           "title": "第12话",
-          "heat": 81
+          "heat": 88
         }
       ],
       "trend24h": [
-        68,
+        69,
         71,
-        71,
-        74,
-        78,
-        82,
-        86,
-        89,
-        90,
-        96,
-        99,
-        98,
-        98,
-        100,
-        97,
-        94,
-        91,
-        89,
-        83,
-        79,
-        75,
         72,
         73,
-        69
+        76,
+        82,
+        84,
+        90,
+        93,
+        94,
+        95,
+        97,
+        99,
+        100,
+        98,
+        94,
+        93,
+        90,
+        82,
+        79,
+        77,
+        74,
+        73,
+        72
       ],
       "trend7d": [
-        89,
+        90,
         93,
-        93,
-        93,
-        97,
+        92,
+        95,
+        98,
         101,
         99
       ],
@@ -180,21 +180,21 @@
       "copyrightNote": "B站热门番剧，剪辑时建议控制单段素材在 30 秒内并加入个人解说/混剪。",
       "heatIndex": 99,
       "rankChange": 0,
-      "surge24h": 13,
-      "surge6h": 24,
+      "surge24h": 45,
+      "surge6h": 21,
       "surgeReason": "B站热播榜在榜，播放量与讨论度持续走高",
       "tags": [
         "剧情"
       ],
       "qualitySource": "全 12 话，B站 1080P",
       "metrics": {
-        "plays": 126839,
+        "plays": 126844,
         "playGrowth": 1268,
         "danmaku": 1124,
         "socialPosts": 147,
         "socialViews": 634,
         "shortViews": 381,
-        "shortGrowth": 40,
+        "shortGrowth": 20,
         "sameMusic": 29,
         "score": 9.7,
         "scoreUsers": 41,
@@ -224,98 +224,98 @@
         {
           "ep": 1,
           "title": "第1话",
-          "heat": 96
+          "heat": 92
         },
         {
           "ep": 2,
           "title": "第2话",
-          "heat": 84
+          "heat": 80
         },
         {
           "ep": 3,
           "title": "第3话",
-          "heat": 75
+          "heat": 70
         },
         {
           "ep": 4,
           "title": "第4话",
-          "heat": 81
+          "heat": 75
         },
         {
           "ep": 5,
           "title": "第5话",
-          "heat": 90
+          "heat": 94
         },
         {
           "ep": 6,
           "title": "第6话",
-          "heat": 98
+          "heat": 80
         },
         {
           "ep": 7,
           "title": "第7话",
-          "heat": 88
+          "heat": 80
         },
         {
           "ep": 8,
           "title": "第8话",
-          "heat": 74
+          "heat": 94
         },
         {
           "ep": 9,
           "title": "第9话",
-          "heat": 77
+          "heat": 90
         },
         {
           "ep": 10,
           "title": "第10话",
-          "heat": 84
+          "heat": 97
         },
         {
           "ep": 11,
           "title": "第11话",
-          "heat": 92
+          "heat": 72
         },
         {
           "ep": 12,
           "title": "第12话",
-          "heat": 99
+          "heat": 86
         }
       ],
       "trend24h": [
+        68,
         69,
-        69,
-        70,
-        74,
+        72,
         75,
-        80,
-        85,
-        87,
-        92,
-        93,
-        96,
-        99,
-        101,
-        97,
-        98,
-        94,
-        92,
-        88,
+        75,
         82,
-        79,
-        77,
-        74,
-        69,
-        69
+        82,
+        89,
+        91,
+        93,
+        97,
+        99,
+        98,
+        99,
+        96,
+        94,
+        93,
+        87,
+        83,
+        80,
+        78,
+        72,
+        72,
+        70
       ],
       "trend7d": [
-        88,
         91,
         92,
-        96,
-        97,
-        97,
-        102
+        93,
+        93,
+        98,
+        101,
+        99
       ],
       "ranks": {
         "daily": 18,
@@ -340,21 +340,21 @@
       "copyrightNote": "B站热门番剧，剪辑时建议控制单段素材在 30 秒内并加入个人解说/混剪。",
       "heatIndex": 91,
       "rankChange": 0,
-      "surge24h": 38,
-      "surge6h": 16,
+      "surge24h": 44,
+      "surge6h": 6,
       "surgeReason": "B站热播榜在榜，播放量与讨论度持续走高",
       "tags": [
         "剧情"
       ],
       "qualitySource": "全 12 话，B站 1080P",
       "metrics": {
-        "plays": 44873,
+        "plays": 44879,
         "playGrowth": 449,
         "danmaku": 139,
         "socialPosts": 57,
         "socialViews": 224,
         "shortViews": 135,
-        "shortGrowth": 31,
+        "shortGrowth": 36,
         "sameMusic": 11,
         "score": 9.9,
         "scoreUsers": 7,
@@ -384,17 +384,17 @@
         {
           "ep": 1,
           "title": "第1话",
-          "heat": 64
+          "heat": 91
         },
         {
           "ep": 2,
           "title": "第2话",
-          "heat": 76
+          "heat": 67
         },
         {
           "ep": 3,
           "title": "第3话",
-          "heat": 66
+          "heat": 75
         },
         {
           "ep": 4,
@@ -404,78 +404,78 @@
         {
           "ep": 5,
           "title": "第5话",
-          "heat": 86
+          "heat": 89
         },
         {
           "ep": 6,
           "title": "第6话",
-          "heat": 67
+          "heat": 68
         },
         {
           "ep": 7,
           "title": "第7话",
-          "heat": 89
+          "heat": 83
         },
         {
           "ep": 8,
           "title": "第8话",
-          "heat": 84
+          "heat": 74
         },
         {
           "ep": 9,
           "title": "第9话",
-          "heat": 78
+          "heat": 85
         },
         {
           "ep": 10,
           "title": "第10话",
-          "heat": 79
+          "heat": 67
         },
         {
           "ep": 11,
           "title": "第11话",
-          "heat": 82
+          "heat": 65
         },
         {
           "ep": 12,
           "title": "第12话",
-          "heat": 87
+          "heat": 67
         }
       ],
       "trend24h": [
-        64,
+        63,
+        63,
         66,
-        65,
-        67,
-        70,
+        66,
+        69,
+        75,
         76,
-        78,
         82,
-        85,
-        86,
-        90,
-        89,
-        89,
-        89,
-        90,
-        86,
         83,
-        82,
-        79,
-        72,
-        72,
-        70,
-        66,
-        64
-      ],
-      "trend7d": [
-        81,
-        81,
         87,
         90,
         89,
+        92,
+        92,
         90,
-        93
+        88,
+        85,
+        82,
+        76,
+        73,
+        69,
+        67,
+        65,
+        64
+      ],
+      "trend7d": [
+        82,
+        83,
+        84,
+        87,
+        88,
+        89,
+        94
       ],
       "ranks": {
         "daily": 15,
@@ -499,8 +499,8 @@
       "copyrightRisk": "medium",
       "copyrightNote": "B站热门番剧，剪辑时建议控制单段素材在 30 秒内并加入个人解说/混剪。",
       "heatIndex": 90,
-      "rankChange": 2,
-      "surge24h": 28,
+      "rankChange": 3,
+      "surge24h": 37,
       "surge6h": 21,
       "surgeReason": "B站热播榜在榜，播放量与讨论度持续走高",
       "tags": [
@@ -508,13 +508,13 @@
       ],
       "qualitySource": "全 12 话，B站 1080P",
       "metrics": {
-        "plays": 84174,
+        "plays": 84196,
         "playGrowth": 842,
         "danmaku": 348,
         "socialPosts": 52,
         "socialViews": 421,
         "shortViews": 253,
-        "shortGrowth": 20,
+        "shortGrowth": 27,
         "sameMusic": 10,
         "score": 9.9,
         "scoreUsers": 8,
@@ -544,27 +544,27 @@
         {
           "ep": 1,
           "title": "第1话",
-          "heat": 73
+          "heat": 88
         },
         {
           "ep": 2,
           "title": "第2话",
-          "heat": 86
+          "heat": 80
         },
         {
           "ep": 3,
           "title": "第3话",
-          "heat": 82
+          "heat": 76
         },
         {
           "ep": 4,
           "title": "第4话",
-          "heat": 64
+          "heat": 72
         },
         {
           "ep": 5,
           "title": "第5话",
-          "heat": 72
+          "heat": 77
         },
         {
           "ep": 6,
@@ -574,67 +574,67 @@
         {
           "ep": 7,
           "title": "第7话",
-          "heat": 83
+          "heat": 69
         },
         {
           "ep": 8,
           "title": "第8话",
-          "heat": 73
+          "heat": 75
         },
         {
           "ep": 9,
           "title": "第9话",
-          "heat": 81
+          "heat": 90
         },
         {
           "ep": 10,
           "title": "第10话",
-          "heat": 80
+          "heat": 73
         },
         {
           "ep": 11,
           "title": "第11话",
-          "heat": 78
+          "heat": 79
         },
         {
           "ep": 12,
           "title": "第12话",
-          "heat": 72
+          "heat": 88
         }
       ],
       "trend24h": [
+        65,
+        62,
         63,
-        63,
-        66,
-        68,
-        70,
-        72,
+        67,
+        71,
+        74,
         76,
-        80,
+        81,
+        83,
+        85,
+        88,
+        89,
+        89,
+        91,
+        89,
         84,
         85,
-        87,
-        90,
-        92,
-        90,
-        87,
-        86,
-        83,
-        79,
-        75,
-        71,
-        71,
-        69,
-        64,
+        81,
+        77,
+        74,
+        70,
+        66,
+        63,
         62
       ],
       "trend7d": [
         82,
-        81,
+        84,
+        85,
+        89,
         86,
-        88,
-        86,
-        88,
+        92,
         91
       ],
       "ranks": {
@@ -660,21 +660,21 @@
       "copyrightNote": "B站热门番剧，剪辑时建议控制单段素材在 30 秒内并加入个人解说/混剪。",
       "heatIndex": 89,
       "rankChange": 0,
-      "surge24h": 27,
-      "surge6h": 17,
+      "surge24h": 20,
+      "surge6h": 23,
       "surgeReason": "B站热播榜在榜，播放量与讨论度持续走高",
       "tags": [
         "剧情"
       ],
       "qualitySource": "全 12 话，B站 1080P",
       "metrics": {
-        "plays": 30157,
+        "plays": 30164,
         "playGrowth": 302,
-        "danmaku": 369,
+        "danmaku": 370,
         "socialPosts": 50,
         "socialViews": 151,
         "shortViews": 90,
-        "shortGrowth": 43,
+        "shortGrowth": 28,
         "sameMusic": 10,
         "score": 9.7,
         "scoreUsers": 8,
@@ -704,17 +704,17 @@
         {
           "ep": 1,
           "title": "第1话",
-          "heat": 83
+          "heat": 87
         },
         {
           "ep": 2,
           "title": "第2话",
-          "heat": 63
+          "heat": 69
         },
         {
           "ep": 3,
           "title": "第3话",
-          "heat": 84
+          "heat": 66
         },
         {
           "ep": 4,
@@ -724,32 +724,32 @@
         {
           "ep": 5,
           "title": "第5话",
-          "heat": 62
+          "heat": 80
         },
         {
           "ep": 6,
           "title": "第6话",
-          "heat": 66
+          "heat": 74
         },
         {
           "ep": 7,
           "title": "第7话",
-          "heat": 77
+          "heat": 89
         },
         {
           "ep": 8,
           "title": "第8话",
-          "heat": 75
+          "heat": 83
         },
         {
           "ep": 9,
           "title": "第9话",
-          "heat": 88
+          "heat": 71
         },
         {
           "ep": 10,
           "title": "第10话",
-          "heat": 83
+          "heat": 79
         },
         {
           "ep": 11,
@@ -759,43 +759,43 @@
         {
           "ep": 12,
           "title": "第12话",
-          "heat": 85
+          "heat": 71
         }
       ],
       "trend24h": [
-        62,
-        62,
-        64,
-        67,
+        63,
+        63,
+        66,
         68,
-        72,
-        76,
-        79,
-        82,
+        68,
+        73,
+        75,
+        80,
+        83,
         84,
+        89,
         88,
+        89,
         90,
-        91,
         87,
         86,
-        84,
-        84,
-        78,
+        83,
+        79,
         77,
-        73,
+        74,
         68,
-        67,
+        68,
         64,
-        63
+        65
       ],
       "trend7d": [
-        79,
         82,
-        83,
-        86,
-        87,
-        90,
-        93
+        82,
+        85,
+        85,
+        89,
+        91,
+        89
       ],
       "ranks": {
         "daily": 13,
@@ -820,21 +820,21 @@
       "copyrightNote": "B站热门番剧，剪辑时建议控制单段素材在 30 秒内并加入个人解说/混剪。",
       "heatIndex": 88,
       "rankChange": 0,
-      "surge24h": 31,
-      "surge6h": 19,
+      "surge24h": 14,
+      "surge6h": 21,
       "surgeReason": "B站热播榜在榜，播放量与讨论度持续走高",
       "tags": [
         "剧情"
       ],
       "qualitySource": "全 12 话，B站 1080P",
       "metrics": {
-        "plays": 46500,
+        "plays": 46507,
         "playGrowth": 465,
         "danmaku": 957,
         "socialPosts": 41,
         "socialViews": 233,
         "shortViews": 140,
-        "shortGrowth": 42,
+        "shortGrowth": 34,
         "sameMusic": 8,
         "score": 9.8,
         "scoreUsers": 11,
@@ -864,102 +864,102 @@
         {
           "ep": 1,
           "title": "第1话",
-          "heat": 72
+          "heat": 64
         },
         {
           "ep": 2,
           "title": "第2话",
-          "heat": 80
+          "heat": 78
         },
         {
           "ep": 3,
           "title": "第3话",
-          "heat": 86
+          "heat": 79
         },
         {
           "ep": 4,
           "title": "第4话",
-          "heat": 71
+          "heat": 62
         },
         {
           "ep": 5,
           "title": "第5话",
-          "heat": 71
+          "heat": 86
         },
         {
           "ep": 6,
           "title": "第6话",
-          "heat": 81
+          "heat": 77
         },
         {
           "ep": 7,
           "title": "第7话",
-          "heat": 65
+          "heat": 78
         },
         {
           "ep": 8,
           "title": "第8话",
-          "heat": 65
+          "heat": 72
         },
         {
           "ep": 9,
           "title": "第9话",
-          "heat": 68
+          "heat": 63
         },
         {
           "ep": 10,
           "title": "第10话",
-          "heat": 63
+          "heat": 79
         },
         {
           "ep": 11,
           "title": "第11话",
-          "heat": 75
+          "heat": 81
         },
         {
           "ep": 12,
           "title": "第12话",
-          "heat": 79
+          "heat": 84
         }
       ],
       "trend24h": [
         61,
-        64,
-        63,
-        64,
-        70,
-        73,
+        61,
+        62,
+        67,
+        66,
+        72,
+        75,
         76,
-        78,
-        80,
-        83,
+        81,
+        84,
+        88,
+        89,
+        89,
+        86,
         85,
-        89,
-        89,
-        86,
-        86,
+        82,
         82,
         80,
-        80,
-        75,
-        71,
+        73,
+        70,
         68,
-        67,
-        63,
-        63
+        65,
+        65,
+        62
       ],
       "trend7d": [
-        80,
+        78,
         82,
         82,
-        83,
-        86,
+        84,
         88,
-        91
+        88,
+        89
       ],
       "ranks": {
-        "daily": 12,
-        "weekly": 12
+        "daily": 11,
+        "weekly": 11
       },
       "dataSource": "bilibili"
     },
@@ -980,21 +980,21 @@
       "copyrightNote": "B站热门番剧，剪辑时建议控制单段素材在 30 秒内并加入个人解说/混剪。",
       "heatIndex": 87,
       "rankChange": 1,
-      "surge24h": 13,
-      "surge6h": 13,
+      "surge24h": 49,
+      "surge6h": 9,
       "surgeReason": "B站热播榜在榜，播放量与讨论度持续走高",
       "tags": [
         "剧情"
       ],
       "qualitySource": "全 12 话，B站 1080P",
       "metrics": {
-        "plays": 58055,
+        "plays": 58069,
         "playGrowth": 581,
         "danmaku": 1093,
         "socialPosts": 36,
         "socialViews": 290,
         "shortViews": 174,
-        "shortGrowth": 24,
+        "shortGrowth": 19,
         "sameMusic": 7,
         "score": 9.8,
         "scoreUsers": 6,
@@ -1024,37 +1024,37 @@
         {
           "ep": 1,
           "title": "第1话",
-          "heat": 84
+          "heat": 68
         },
         {
           "ep": 2,
           "title": "第2话",
-          "heat": 82
+          "heat": 66
         },
         {
           "ep": 3,
           "title": "第3话",
-          "heat": 69
+          "heat": 75
         },
         {
           "ep": 4,
           "title": "第4话",
-          "heat": 65
+          "heat": 75
         },
         {
           "ep": 5,
           "title": "第5话",
-          "heat": 70
+          "heat": 68
         },
         {
           "ep": 6,
           "title": "第6话",
-          "heat": 68
+          "heat": 81
         },
         {
           "ep": 7,
           "title": "第7话",
-          "heat": 81
+          "heat": 62
         },
         {
           "ep": 8,
@@ -1064,12 +1064,12 @@
         {
           "ep": 9,
           "title": "第9话",
-          "heat": 87
+          "heat": 71
         },
         {
           "ep": 10,
           "title": "第10话",
-          "heat": 67
+          "heat": 82
         },
         {
           "ep": 11,
@@ -1079,43 +1079,43 @@
         {
           "ep": 12,
           "title": "第12话",
-          "heat": 70
+          "heat": 73
         }
       ],
       "trend24h": [
         61,
-        61,
-        61,
-        65,
-        67,
-        69,
-        73,
-        78,
-        82,
-        83,
-        87,
-        89,
-        88,
-        85,
-        84,
-        83,
-        82,
-        76,
-        74,
-        71,
-        69,
-        67,
+        63,
         64,
-        63
+        64,
+        67,
+        70,
+        74,
+        77,
+        81,
+        84,
+        84,
+        88,
+        87,
+        85,
+        87,
+        83,
+        82,
+        77,
+        75,
+        72,
+        66,
+        65,
+        62,
+        62
       ],
       "trend7d": [
-        77,
-        78,
-        82,
-        86,
-        83,
-        87,
-        88
+        76,
+        80,
+        84,
+        85,
+        85,
+        88,
+        91
       ],
       "ranks": {
         "daily": 10,
@@ -1140,21 +1140,21 @@
       "copyrightNote": "B站热门番剧，剪辑时建议控制单段素材在 30 秒内并加入个人解说/混剪。",
       "heatIndex": 86,
       "rankChange": 0,
-      "surge24h": 39,
-      "surge6h": 19,
+      "surge24h": 16,
+      "surge6h": 23,
       "surgeReason": "B站热播榜在榜，播放量与讨论度持续走高",
       "tags": [
         "剧情"
       ],
       "qualitySource": "全 12 话，B站 1080P",
       "metrics": {
-        "plays": 51718,
+        "plays": 51728,
         "playGrowth": 517,
         "danmaku": 349,
         "socialPosts": 37,
         "socialViews": 259,
         "shortViews": 155,
-        "shortGrowth": 32,
+        "shortGrowth": 19,
         "sameMusic": 7,
         "score": 9.5,
         "scoreUsers": 13,
@@ -1184,102 +1184,102 @@
         {
           "ep": 1,
           "title": "第1话",
-          "heat": 81
+          "heat": 66
         },
         {
           "ep": 2,
           "title": "第2话",
-          "heat": 82
+          "heat": 76
         },
         {
           "ep": 3,
           "title": "第3话",
-          "heat": 68
+          "heat": 74
         },
         {
           "ep": 4,
           "title": "第4话",
-          "heat": 66
+          "heat": 68
         },
         {
           "ep": 5,
           "title": "第5话",
-          "heat": 79
+          "heat": 77
         },
         {
           "ep": 6,
           "title": "第6话",
-          "heat": 66
+          "heat": 79
         },
         {
           "ep": 7,
           "title": "第7话",
-          "heat": 86
+          "heat": 64
         },
         {
           "ep": 8,
           "title": "第8话",
-          "heat": 83
+          "heat": 85
         },
         {
           "ep": 9,
           "title": "第9话",
-          "heat": 79
+          "heat": 81
         },
         {
           "ep": 10,
           "title": "第10话",
-          "heat": 72
+          "heat": 68
         },
         {
           "ep": 11,
           "title": "第11话",
-          "heat": 70
+          "heat": 72
         },
         {
           "ep": 12,
           "title": "第12话",
-          "heat": 82
+          "heat": 81
         }
       ],
       "trend24h": [
+        60,
         61,
-        59,
+        60,
         63,
-        64,
-        65,
-        68,
-        73,
-        75,
-        81,
-        81,
-        86,
-        84,
-        85,
-        84,
-        84,
-        84,
-        78,
-        76,
-        72,
-        70,
         66,
-        65,
-        63,
-        61
-      ],
-      "trend7d": [
-        77,
+        70,
+        75,
         78,
         80,
         81,
         83,
         85,
-        90
+        85,
+        86,
+        82,
+        83,
+        81,
+        77,
+        73,
+        68,
+        68,
+        64,
+        62,
+        61
+      ],
+      "trend7d": [
+        76,
+        81,
+        79,
+        81,
+        86,
+        84,
+        89
       ],
       "ranks": {
-        "daily": 11,
-        "weekly": 11
+        "daily": 12,
+        "weekly": 12
       },
       "dataSource": "bilibili"
     },
@@ -1300,21 +1300,21 @@
       "copyrightNote": "B站热门番剧，剪辑时建议控制单段素材在 30 秒内并加入个人解说/混剪。",
       "heatIndex": 86,
       "rankChange": 0,
-      "surge24h": 35,
-      "surge6h": 8,
+      "surge24h": 21,
+      "surge6h": 6,
       "surgeReason": "B站热播榜在榜，播放量与讨论度持续走高",
       "tags": [
         "剧情"
       ],
       "qualitySource": "全 12 话，B站 1080P",
       "metrics": {
-        "plays": 27632,
+        "plays": 27639,
         "playGrowth": 276,
         "danmaku": 955,
         "socialPosts": 33,
         "socialViews": 138,
         "shortViews": 83,
-        "shortGrowth": 21,
+        "shortGrowth": 16,
         "sameMusic": 7,
         "score": 9.8,
         "scoreUsers": 4,
@@ -1344,27 +1344,27 @@
         {
           "ep": 1,
           "title": "第1话",
-          "heat": 65
+          "heat": 83
         },
         {
           "ep": 2,
           "title": "第2话",
-          "heat": 72
+          "heat": 76
         },
         {
           "ep": 3,
           "title": "第3话",
-          "heat": 71
+          "heat": 68
         },
         {
           "ep": 4,
           "title": "第4话",
-          "heat": 70
+          "heat": 81
         },
         {
           "ep": 5,
           "title": "第5话",
-          "heat": 83
+          "heat": 86
         },
         {
           "ep": 6,
@@ -1374,68 +1374,68 @@
         {
           "ep": 7,
           "title": "第7话",
-          "heat": 81
+          "heat": 66
         },
         {
           "ep": 8,
           "title": "第8话",
-          "heat": 83
+          "heat": 63
         },
         {
           "ep": 9,
           "title": "第9话",
-          "heat": 69
+          "heat": 83
         },
         {
           "ep": 10,
           "title": "第10话",
-          "heat": 79
+          "heat": 69
         },
         {
           "ep": 11,
           "title": "第11话",
-          "heat": 63
+          "heat": 69
         },
         {
           "ep": 12,
           "title": "第12话",
-          "heat": 60
+          "heat": 82
         }
       ],
       "trend24h": [
-        62,
         61,
         62,
         63,
+        64,
         65,
-        70,
-        72,
-        75,
-        81,
-        84,
+        69,
+        73,
+        78,
+        80,
         83,
+        85,
+        85,
         86,
-        87,
-        84,
-        82,
+        85,
+        85,
         81,
         78,
-        74,
-        74,
-        71,
-        66,
+        76,
+        73,
+        68,
+        65,
         64,
         60,
-        59
+        60
       ],
       "trend7d": [
-        80,
         79,
-        80,
+        81,
+        79,
         83,
-        84,
-        85,
-        88
+        83,
+        86,
+        89
       ],
       "ranks": {
         "daily": 14,
@@ -1444,11 +1444,11 @@
       "dataSource": "bilibili"
     },
     {
-      "id": 106311,
-      "title": "笨女孩",
-      "titleEn": "笨女孩",
-      "cover": "http://i0.hdslb.com/bfs/bangumi/c897c607f6d2e40a18cb9656aed48ea26c252721.jpg",
-      "color": "#3978c6",
+      "id": 147083,
+      "title": "迷宫饭",
+      "titleEn": "迷宫饭",
+      "cover": "https://i0.hdslb.com/bfs/bangumi/image/8cf02211c3fefa4eccc7307ca4fab404707d0cf7.png",
+      "color": "#c6ac39",
       "season": "B站热播",
       "status": "ongoing",
       "genres": [
@@ -1460,26 +1460,26 @@
       "copyrightNote": "B站热门番剧，剪辑时建议控制单段素材在 30 秒内并加入个人解说/混剪。",
       "heatIndex": 86,
       "rankChange": 0,
-      "surge24h": 20,
-      "surge6h": 6,
+      "surge24h": 49,
+      "surge6h": 15,
       "surgeReason": "B站热播榜在榜，播放量与讨论度持续走高",
       "tags": [
         "剧情"
       ],
       "qualitySource": "全 12 话，B站 1080P",
       "metrics": {
-        "plays": 19620,
-        "playGrowth": 196,
-        "danmaku": 224,
-        "socialPosts": 42,
-        "socialViews": 98,
-        "shortViews": 59,
-        "shortGrowth": 35,
-        "sameMusic": 8,
-        "score": 9.3,
-        "scoreUsers": 4,
-        "biliFavorites": 421,
-        "biliCoins": 42
+        "plays": 29858,
+        "playGrowth": 299,
+        "danmaku": 95,
+        "socialPosts": 34,
+        "socialViews": 149,
+        "shortViews": 90,
+        "shortGrowth": 31,
+        "sameMusic": 7,
+        "score": 9.8,
+        "scoreUsers": 2,
+        "biliFavorites": 335,
+        "biliCoins": 68
       },
       "audience": [
         {
@@ -1504,102 +1504,102 @@
         {
           "ep": 1,
           "title": "第1话",
-          "heat": 64
+          "heat": 62
         },
         {
           "ep": 2,
           "title": "第2话",
-          "heat": 80
+          "heat": 64
         },
         {
           "ep": 3,
           "title": "第3话",
-          "heat": 70
+          "heat": 72
         },
         {
           "ep": 4,
           "title": "第4话",
-          "heat": 61
+          "heat": 77
         },
         {
           "ep": 5,
           "title": "第5话",
-          "heat": 83
+          "heat": 80
         },
         {
           "ep": 6,
           "title": "第6话",
-          "heat": 67
+          "heat": 85
         },
         {
           "ep": 7,
           "title": "第7话",
-          "heat": 68
+          "heat": 63
         },
         {
           "ep": 8,
           "title": "第8话",
-          "heat": 62
+          "heat": 67
         },
         {
           "ep": 9,
           "title": "第9话",
-          "heat": 76
+          "heat": 77
         },
         {
           "ep": 10,
           "title": "第10话",
-          "heat": 64
+          "heat": 61
         },
         {
           "ep": 11,
           "title": "第11话",
-          "heat": 61
+          "heat": 69
         },
         {
           "ep": 12,
           "title": "第12话",
-          "heat": 79
+          "heat": 80
         }
       ],
       "trend24h": [
-        62,
-        62,
+        59,
         61,
+        62,
         63,
-        68,
+        67,
         69,
-        74,
+        73,
         76,
-        81,
-        83,
-        85,
-        86,
-        85,
-        86,
-        82,
-        82,
         78,
-        77,
-        72,
-        69,
+        81,
+        86,
+        84,
+        85,
+        84,
+        86,
+        82,
+        81,
+        78,
+        74,
+        70,
+        67,
         66,
-        64,
-        61,
+        62,
         61
       ],
       "trend7d": [
         75,
-        80,
+        78,
         83,
-        82,
         85,
-        86,
-        86
+        85,
+        88,
+        89
       ],
       "ranks": {
-        "daily": 19,
-        "weekly": 19
+        "daily": 20,
+        "weekly": 20
       },
       "dataSource": "bilibili"
     },
@@ -1619,22 +1619,22 @@
       "copyrightRisk": "medium",
       "copyrightNote": "B站热门番剧，剪辑时建议控制单段素材在 30 秒内并加入个人解说/混剪。",
       "heatIndex": 85,
-      "rankChange": 3,
-      "surge24h": 25,
-      "surge6h": 23,
+      "rankChange": 1,
+      "surge24h": 46,
+      "surge6h": 8,
       "surgeReason": "B站热播榜在榜，播放量与讨论度持续走高",
       "tags": [
         "剧情"
       ],
       "qualitySource": "全 12 话，B站 1080P",
       "metrics": {
-        "plays": 32614,
+        "plays": 32628,
         "playGrowth": 326,
-        "danmaku": 499,
+        "danmaku": 500,
         "socialPosts": 27,
         "socialViews": 163,
         "shortViews": 98,
-        "shortGrowth": 45,
+        "shortGrowth": 22,
         "sameMusic": 5,
         "score": 9.9,
         "scoreUsers": 6,
@@ -1664,102 +1664,102 @@
         {
           "ep": 1,
           "title": "第1话",
-          "heat": 72
+          "heat": 83
         },
         {
           "ep": 2,
           "title": "第2话",
-          "heat": 66
+          "heat": 65
         },
         {
           "ep": 3,
           "title": "第3话",
-          "heat": 66
+          "heat": 71
         },
         {
           "ep": 4,
           "title": "第4话",
-          "heat": 76
+          "heat": 68
         },
         {
           "ep": 5,
           "title": "第5话",
-          "heat": 67
+          "heat": 74
         },
         {
           "ep": 6,
           "title": "第6话",
-          "heat": 75
+          "heat": 69
         },
         {
           "ep": 7,
           "title": "第7话",
-          "heat": 64
+          "heat": 79
         },
         {
           "ep": 8,
           "title": "第8话",
-          "heat": 68
+          "heat": 75
         },
         {
           "ep": 9,
           "title": "第9话",
-          "heat": 81
+          "heat": 80
         },
         {
           "ep": 10,
           "title": "第10话",
-          "heat": 66
+          "heat": 74
         },
         {
           "ep": 11,
           "title": "第11话",
-          "heat": 67
+          "heat": 60
         },
         {
           "ep": 12,
           "title": "第12话",
-          "heat": 81
+          "heat": 63
         }
       ],
       "trend24h": [
-        58,
         60,
-        62,
-        63,
-        66,
-        69,
+        60,
+        61,
+        65,
+        67,
+        67,
         73,
-        74,
-        78,
-        81,
-        83,
-        86,
-        86,
-        85,
+        75,
+        77,
         83,
         82,
-        77,
+        86,
+        84,
+        86,
+        82,
+        81,
+        78,
         76,
         71,
         67,
-        66,
-        62,
-        63,
-        59
+        65,
+        65,
+        61,
+        62
       ],
       "trend7d": [
-        78,
+        75,
         76,
-        79,
-        80,
         82,
-        84,
+        81,
+        83,
+        83,
         88
       ],
       "ranks": {
-        "daily": 9,
-        "weekly": 9
+        "daily": 8,
+        "weekly": 8
       },
       "dataSource": "bilibili"
     },
@@ -1780,7 +1780,7 @@
       "copyrightNote": "B站热门番剧，剪辑时建议控制单段素材在 30 秒内并加入个人解说/混剪。",
       "heatIndex": 85,
       "rankChange": 0,
-      "surge24h": 44,
+      "surge24h": 15,
       "surge6h": 14,
       "surgeReason": "B站热播榜在榜，播放量与讨论度持续走高",
       "tags": [
@@ -1788,7 +1788,7 @@
       ],
       "qualitySource": "全 12 话，B站 1080P",
       "metrics": {
-        "plays": 17967,
+        "plays": 17973,
         "playGrowth": 180,
         "danmaku": 35,
         "socialPosts": 31,
@@ -1824,102 +1824,102 @@
         {
           "ep": 1,
           "title": "第1话",
-          "heat": 68
+          "heat": 67
         },
         {
           "ep": 2,
           "title": "第2话",
-          "heat": 69
+          "heat": 78
         },
         {
           "ep": 3,
           "title": "第3话",
-          "heat": 84
+          "heat": 80
         },
         {
           "ep": 4,
           "title": "第4话",
-          "heat": 75
+          "heat": 77
         },
         {
           "ep": 5,
           "title": "第5话",
-          "heat": 72
+          "heat": 84
         },
         {
           "ep": 6,
           "title": "第6话",
-          "heat": 62
+          "heat": 79
         },
         {
           "ep": 7,
           "title": "第7话",
-          "heat": 79
+          "heat": 81
         },
         {
           "ep": 8,
           "title": "第8话",
-          "heat": 61
+          "heat": 82
         },
         {
           "ep": 9,
           "title": "第9话",
-          "heat": 78
+          "heat": 67
         },
         {
           "ep": 10,
           "title": "第10话",
-          "heat": 85
+          "heat": 78
         },
         {
           "ep": 11,
           "title": "第11话",
-          "heat": 70
+          "heat": 65
         },
         {
           "ep": 12,
           "title": "第12话",
-          "heat": 75
+          "heat": 66
         }
       ],
       "trend24h": [
-        60,
-        59,
+        58,
+        62,
         61,
-        64,
+        62,
+        66,
         67,
-        68,
-        72,
-        76,
-        79,
-        82,
-        82,
-        86,
-        85,
-        83,
-        82,
-        80,
-        77,
         74,
+        75,
+        80,
+        80,
+        83,
+        86,
+        84,
+        84,
+        85,
+        80,
+        78,
+        76,
         71,
         68,
-        66,
+        64,
         62,
-        60,
-        60
+        63,
+        58
       ],
       "trend7d": [
         77,
+        76,
         80,
-        82,
+        84,
         83,
-        82,
         83,
-        88
+        85
       ],
       "ranks": {
-        "daily": 20,
-        "weekly": 20
+        "daily": 19,
+        "weekly": 19
       },
       "dataSource": "bilibili"
     },
@@ -1940,21 +1940,21 @@
       "copyrightNote": "B站热门番剧，剪辑时建议控制单段素材在 30 秒内并加入个人解说/混剪。",
       "heatIndex": 84,
       "rankChange": 0,
-      "surge24h": 27,
-      "surge6h": 21,
+      "surge24h": 31,
+      "surge6h": 18,
       "surgeReason": "B站热播榜在榜，播放量与讨论度持续走高",
       "tags": [
         "剧情"
       ],
       "qualitySource": "全 12 话，B站 1080P",
       "metrics": {
-        "plays": 28231,
+        "plays": 28237,
         "playGrowth": 282,
         "danmaku": 161,
         "socialPosts": 20,
         "socialViews": 141,
         "shortViews": 85,
-        "shortGrowth": 31,
+        "shortGrowth": 18,
         "sameMusic": 4,
         "score": 9.9,
         "scoreUsers": 12,
@@ -1984,27 +1984,27 @@
         {
           "ep": 1,
           "title": "第1话",
-          "heat": 64
+          "heat": 73
         },
         {
           "ep": 2,
           "title": "第2话",
-          "heat": 75
+          "heat": 61
         },
         {
           "ep": 3,
           "title": "第3话",
-          "heat": 68
+          "heat": 70
         },
         {
           "ep": 4,
           "title": "第4话",
-          "heat": 70
+          "heat": 60
         },
         {
           "ep": 5,
           "title": "第5话",
-          "heat": 76
+          "heat": 68
         },
         {
           "ep": 6,
@@ -2014,68 +2014,68 @@
         {
           "ep": 7,
           "title": "第7话",
-          "heat": 59
+          "heat": 82
         },
         {
           "ep": 8,
           "title": "第8话",
-          "heat": 59
+          "heat": 67
         },
         {
           "ep": 9,
           "title": "第9话",
-          "heat": 61
+          "heat": 66
         },
         {
           "ep": 10,
           "title": "第10话",
-          "heat": 77
+          "heat": 78
         },
         {
           "ep": 11,
           "title": "第11话",
-          "heat": 68
+          "heat": 82
         },
         {
           "ep": 12,
           "title": "第12话",
-          "heat": 82
+          "heat": 78
         }
       ],
       "trend24h": [
+        58,
         57,
-        59,
-        61,
-        61,
-        67,
+        62,
+        64,
+        63,
+        69,
         70,
-        73,
-        76,
-        79,
-        80,
-        81,
-        84,
-        86,
+        74,
+        77,
+        82,
+        83,
+        82,
+        83,
+        85,
         82,
         81,
-        80,
-        78,
-        73,
-        72,
+        77,
+        76,
+        71,
         68,
         65,
         61,
-        60,
-        59
+        59,
+        60
       ],
       "trend7d": [
-        78,
         77,
         79,
         80,
         80,
         83,
-        84
+        86,
+        86
       ],
       "ranks": {
         "daily": 17,
@@ -2099,22 +2099,22 @@
       "copyrightRisk": "medium",
       "copyrightNote": "B站热门番剧，剪辑时建议控制单段素材在 30 秒内并加入个人解说/混剪。",
       "heatIndex": 82,
-      "rankChange": 3,
-      "surge24h": 41,
-      "surge6h": 23,
+      "rankChange": 2,
+      "surge24h": 18,
+      "surge6h": 9,
       "surgeReason": "B站热播榜在榜，播放量与讨论度持续走高",
       "tags": [
         "剧情"
       ],
       "qualitySource": "全 12 话，B站 1080P",
       "metrics": {
-        "plays": 118232,
-        "playGrowth": 1182,
+        "plays": 118271,
+        "playGrowth": 1183,
         "danmaku": 365,
         "socialPosts": 13,
         "socialViews": 591,
         "shortViews": 355,
-        "shortGrowth": 22,
+        "shortGrowth": 17,
         "sameMusic": 3,
         "score": 9.8,
         "scoreUsers": 1,
@@ -2144,102 +2144,102 @@
         {
           "ep": 1,
           "title": "第1话",
-          "heat": 60
+          "heat": 79
         },
         {
           "ep": 2,
           "title": "第2话",
-          "heat": 65
+          "heat": 67
         },
         {
           "ep": 3,
           "title": "第3话",
-          "heat": 75
+          "heat": 58
         },
         {
           "ep": 4,
           "title": "第4话",
-          "heat": 70
+          "heat": 75
         },
         {
           "ep": 5,
           "title": "第5话",
-          "heat": 70
+          "heat": 76
         },
         {
           "ep": 6,
           "title": "第6话",
-          "heat": 77
+          "heat": 76
         },
         {
           "ep": 7,
           "title": "第7话",
-          "heat": 65
+          "heat": 58
         },
         {
           "ep": 8,
           "title": "第8话",
-          "heat": 76
+          "heat": 64
         },
         {
           "ep": 9,
           "title": "第9话",
-          "heat": 72
+          "heat": 80
         },
         {
           "ep": 10,
           "title": "第10话",
-          "heat": 77
+          "heat": 65
         },
         {
           "ep": 11,
           "title": "第11话",
-          "heat": 63
+          "heat": 58
         },
         {
           "ep": 12,
           "title": "第12话",
-          "heat": 73
+          "heat": 69
         }
       ],
       "trend24h": [
-        59,
-        58,
+        57,
+        57,
+        57,
         60,
-        60,
-        63,
-        68,
-        70,
-        72,
-        77,
-        80,
-        80,
-        81,
-        83,
-        80,
-        81,
-        79,
-        74,
-        73,
-        68,
-        66,
         64,
-        59,
+        66,
+        71,
+        73,
+        75,
+        77,
+        81,
+        81,
+        84,
+        82,
+        79,
+        79,
+        77,
+        71,
+        70,
+        66,
+        63,
+        62,
         61,
-        59
+        56
       ],
       "trend7d": [
-        75,
-        74,
-        77,
+        73,
+        76,
+        79,
         78,
         80,
-        83,
-        84
+        80,
+        82
       ],
       "ranks": {
-        "daily": 3,
-        "weekly": 3
+        "daily": 4,
+        "weekly": 4
       },
       "dataSource": "bilibili"
     },
@@ -2260,21 +2260,21 @@
       "copyrightNote": "B站热门番剧，剪辑时建议控制单段素材在 30 秒内并加入个人解说/混剪。",
       "heatIndex": 80,
       "rankChange": 2,
-      "surge24h": 43,
-      "surge6h": 13,
+      "surge24h": 45,
+      "surge6h": 10,
       "surgeReason": "B站热播榜在榜，播放量与讨论度持续走高",
       "tags": [
         "剧情"
       ],
       "qualitySource": "全 12 话，B站 1080P",
       "metrics": {
-        "plays": 11135,
+        "plays": 11145,
         "playGrowth": 111,
         "danmaku": 104,
         "socialPosts": 3,
         "socialViews": 56,
         "shortViews": 33,
-        "shortGrowth": 45,
+        "shortGrowth": 33,
         "sameMusic": 1,
         "score": 9.7,
         "scoreUsers": 1,
@@ -2304,102 +2304,102 @@
         {
           "ep": 1,
           "title": "第1话",
-          "heat": 64
+          "heat": 73
         },
         {
           "ep": 2,
           "title": "第2话",
-          "heat": 75
+          "heat": 57
         },
         {
           "ep": 3,
           "title": "第3话",
-          "heat": 57
+          "heat": 61
         },
         {
           "ep": 4,
           "title": "第4话",
-          "heat": 68
+          "heat": 77
         },
         {
           "ep": 5,
           "title": "第5话",
-          "heat": 68
+          "heat": 79
         },
         {
           "ep": 6,
           "title": "第6话",
-          "heat": 66
+          "heat": 70
         },
         {
           "ep": 7,
           "title": "第7话",
-          "heat": 60
+          "heat": 77
         },
         {
           "ep": 8,
           "title": "第8话",
-          "heat": 71
+          "heat": 63
         },
         {
           "ep": 9,
           "title": "第9话",
-          "heat": 79
+          "heat": 57
         },
         {
           "ep": 10,
           "title": "第10话",
-          "heat": 69
+          "heat": 79
         },
         {
           "ep": 11,
           "title": "第11话",
-          "heat": 77
+          "heat": 69
         },
         {
           "ep": 12,
           "title": "第12话",
-          "heat": 59
+          "heat": 73
         }
       ],
       "trend24h": [
-        57,
-        55,
-        57,
         58,
-        62,
-        63,
-        68,
-        70,
-        74,
-        77,
-        80,
-        80,
-        82,
-        79,
-        77,
-        75,
-        73,
+        57,
+        59,
+        61,
+        61,
+        67,
+        66,
         69,
-        68,
+        73,
+        78,
+        77,
+        80,
+        79,
+        80,
+        79,
+        76,
+        73,
+        72,
+        69,
         66,
         62,
-        59,
-        59,
-        57
+        58,
+        56,
+        58
       ],
       "trend7d": [
-        74,
+        72,
         74,
         77,
         76,
-        77,
-        79,
-        82
+        80,
+        82,
+        84
       ],
       "ranks": {
-        "daily": 7,
-        "weekly": 7
+        "daily": 9,
+        "weekly": 9
       },
       "dataSource": "bilibili"
     },
@@ -2420,21 +2420,21 @@
       "copyrightNote": "B站热门番剧，剪辑时建议控制单段素材在 30 秒内并加入个人解说/混剪。",
       "heatIndex": 79,
       "rankChange": 0,
-      "surge24h": 31,
-      "surge6h": 22,
+      "surge24h": 42,
+      "surge6h": 14,
       "surgeReason": "B站热播榜在榜，播放量与讨论度持续走高",
       "tags": [
         "剧情"
       ],
       "qualitySource": "全 12 话，B站 1080P",
       "metrics": {
-        "plays": 17537,
+        "plays": 17539,
         "playGrowth": 175,
         "danmaku": 96,
         "socialPosts": 25,
         "socialViews": 88,
         "shortViews": 53,
-        "shortGrowth": 38,
+        "shortGrowth": 23,
         "sameMusic": 5,
         "score": 7.9,
         "scoreUsers": 2,
@@ -2464,32 +2464,32 @@
         {
           "ep": 1,
           "title": "第1话",
-          "heat": 67
+          "heat": 65
         },
         {
           "ep": 2,
           "title": "第2话",
-          "heat": 70
+          "heat": 56
         },
         {
           "ep": 3,
           "title": "第3话",
-          "heat": 66
+          "heat": 75
         },
         {
           "ep": 4,
           "title": "第4话",
-          "heat": 56
+          "heat": 64
         },
         {
           "ep": 5,
           "title": "第5话",
-          "heat": 56
+          "heat": 59
         },
         {
           "ep": 6,
           "title": "第6话",
-          "heat": 67
+          "heat": 69
         },
         {
           "ep": 7,
@@ -2499,63 +2499,63 @@
         {
           "ep": 8,
           "title": "第8话",
-          "heat": 61
+          "heat": 71
         },
         {
           "ep": 9,
           "title": "第9话",
-          "heat": 65
+          "heat": 60
         },
         {
           "ep": 10,
           "title": "第10话",
-          "heat": 70
+          "heat": 76
         },
         {
           "ep": 11,
           "title": "第11话",
-          "heat": 62
+          "heat": 69
         },
         {
           "ep": 12,
           "title": "第12话",
-          "heat": 77
+          "heat": 65
         }
       ],
       "trend24h": [
+        54,
         55,
-        56,
+        55,
         57,
-        57,
-        61,
-        64,
-        65,
-        71,
-        75,
-        74,
-        79,
-        77,
-        79,
-        77,
-        78,
-        75,
-        74,
-        71,
-        68,
-        63,
-        62,
         60,
+        62,
+        68,
+        69,
+        74,
+        77,
+        77,
+        77,
+        80,
+        77,
+        77,
+        74,
+        74,
+        70,
+        67,
+        65,
+        60,
+        59,
         57,
         55
       ],
       "trend7d": [
-        69,
-        72,
-        75,
-        75,
-        80,
+        73,
+        71,
+        73,
+        76,
         79,
-        79
+        81,
+        83
       ],
       "ranks": {
         "daily": 16,
@@ -2582,8 +2582,8 @@
       "copyrightNote": "已完结番剧二创环境相对宽松，仍建议避免大段无加工原片搬运。",
       "heatIndex": 67,
       "rankChange": "new",
-      "surge24h": 15,
-      "surge6h": 5,
+      "surge24h": 9,
+      "surge6h": 4,
       "surgeReason": "口碑持续发酵，Bangumi 8.9 分，\"科幻、中二病\" 相关讨论度高",
       "tags": [
         "科幻",
@@ -2592,17 +2592,17 @@
       ],
       "qualitySource": "全 25 话，主流平台 1080P",
       "metrics": {
-        "plays": 8255,
+        "plays": 8258,
         "playGrowth": 41,
-        "danmaku": 660,
-        "socialPosts": 1651,
+        "danmaku": 661,
+        "socialPosts": 1652,
         "socialViews": 25,
         "shortViews": 17,
-        "shortGrowth": 12,
+        "shortGrowth": 7,
         "sameMusic": 413,
         "score": 8.9,
         "scoreUsers": 4,
-        "biliFavorites": 4128,
+        "biliFavorites": 4129,
         "biliCoins": 0
       },
       "audience": [
@@ -2661,52 +2661,52 @@
         {
           "ep": 1,
           "title": "第1话",
-          "heat": 61
+          "heat": 63
         },
         {
           "ep": 2,
           "title": "第2话",
-          "heat": 60
+          "heat": 61
         },
         {
           "ep": 3,
           "title": "第3话",
-          "heat": 57
+          "heat": 62
         },
         {
           "ep": 4,
           "title": "第4话",
-          "heat": 56
+          "heat": 58
         },
         {
           "ep": 5,
           "title": "第5话",
-          "heat": 49
+          "heat": 48
         },
         {
           "ep": 6,
           "title": "第6话",
-          "heat": 43
+          "heat": 42
         },
         {
           "ep": 7,
           "title": "第7话",
-          "heat": 41
+          "heat": 42
         },
         {
           "ep": 8,
           "title": "第8话",
-          "heat": 41
+          "heat": 43
         },
         {
           "ep": 9,
           "title": "第9话",
-          "heat": 47
+          "heat": 48
         },
         {
           "ep": 10,
           "title": "第10话",
-          "heat": 52
+          "heat": 55
         },
         {
           "ep": 11,
@@ -2716,43 +2716,43 @@
         {
           "ep": 12,
           "title": "第12话",
-          "heat": 65
+          "heat": 66
         }
       ],
       "trend24h": [
+        45,
         46,
-        49,
-        47,
-        51,
-        51,
-        55,
-        58,
-        58,
-        61,
+        48,
+        48,
+        52,
+        56,
+        59,
+        59,
+        63,
         63,
         64,
-        66,
-        66,
-        66,
         67,
+        65,
+        68,
+        67,
+        63,
         64,
-        62,
-        59,
+        60,
         58,
+        56,
         53,
-        53,
-        48,
-        48,
-        49
+        50,
+        47,
+        48
       ],
       "trend7d": [
+        63,
         61,
-        62,
-        64,
-        66,
-        66,
-        67,
-        68
+        63,
+        63,
+        65,
+        68,
+        69
       ],
       "ranks": {},
       "dataSource": "bangumi"
@@ -2776,8 +2776,8 @@
       "copyrightNote": "连载新番版权方对二创管控较严，剪辑时避免完整集数搬运，建议控制单段素材在 30 秒内并加入个人解说/混剪。",
       "heatIndex": 67,
       "rankChange": "new",
-      "surge24h": 128,
-      "surge6h": 58,
+      "surge24h": 123,
+      "surge6h": 56,
       "surgeReason": "连载中剧情推进，\"柯南、-完结摇摇无指日……\" 话题带动切片传播",
       "tags": [
         "推理",
@@ -2786,13 +2786,13 @@
       ],
       "qualitySource": "主流平台 1080P",
       "metrics": {
-        "plays": 226226,
+        "plays": 226296,
         "playGrowth": 1131,
         "danmaku": 2344,
-        "socialPosts": 570,
+        "socialPosts": 571,
         "socialViews": 9,
         "shortViews": 6,
-        "shortGrowth": 102,
+        "shortGrowth": 98,
         "sameMusic": 143,
         "score": 7.5,
         "scoreUsers": 1,
@@ -2855,7 +2855,7 @@
         {
           "ep": 1,
           "title": "第1话",
-          "heat": 40
+          "heat": 41
         },
         {
           "ep": 2,
@@ -2865,37 +2865,37 @@
         {
           "ep": 3,
           "title": "第3话",
-          "heat": 42
+          "heat": 39
         },
         {
           "ep": 4,
           "title": "第4话",
-          "heat": 37
+          "heat": 34
         },
         {
           "ep": 5,
           "title": "第5话",
-          "heat": 36
+          "heat": 32
         },
         {
           "ep": 6,
           "title": "第6话",
-          "heat": 27
+          "heat": 26
         },
         {
           "ep": 7,
           "title": "第7话",
-          "heat": 30
+          "heat": 27
         },
         {
           "ep": 8,
           "title": "第8话",
-          "heat": 30
+          "heat": 29
         },
         {
           "ep": 9,
           "title": "第9话",
-          "heat": 31
+          "heat": 32
         },
         {
           "ep": 10,
@@ -2905,48 +2905,48 @@
         {
           "ep": 11,
           "title": "第11话",
-          "heat": 37
+          "heat": 40
         },
         {
           "ep": 12,
           "title": "第12话",
-          "heat": 46
+          "heat": 44
         }
       ],
       "trend24h": [
+        45,
         48,
-        47,
-        50,
-        50,
-        52,
-        53,
-        58,
-        58,
-        64,
-        62,
-        64,
-        68,
-        65,
-        66,
-        65,
-        63,
-        61,
-        58,
-        55,
-        53,
-        53,
+        48,
         49,
-        48,
-        49
+        52,
+        54,
+        56,
+        60,
+        62,
+        63,
+        66,
+        67,
+        67,
+        67,
+        66,
+        62,
+        62,
+        59,
+        59,
+        54,
+        52,
+        50,
+        49,
+        47
       ],
       "trend7d": [
-        63,
-        63,
-        65,
+        60,
         62,
-        64,
+        63,
+        62,
+        67,
         66,
-        67
+        71
       ],
       "ranks": {
         "daily": 1,
@@ -2973,8 +2973,8 @@
       "copyrightNote": "已完结番剧二创环境相对宽松，仍建议避免大段无加工原片搬运。",
       "heatIndex": 66,
       "rankChange": "new",
-      "surge24h": 10,
-      "surge6h": 4,
+      "surge24h": 29,
+      "surge6h": 10,
       "surgeReason": "口碑持续发酵，Bangumi 8.8 分，\"钢之炼金术师、BONES\" 相关讨论度高",
       "tags": [
         "热血",
@@ -2983,17 +2983,17 @@
       ],
       "qualitySource": "全 64 话，主流平台 1080P",
       "metrics": {
-        "plays": 5298,
-        "playGrowth": 26,
+        "plays": 5300,
+        "playGrowth": 27,
         "danmaku": 424,
         "socialPosts": 1060,
         "socialViews": 16,
         "shortViews": 11,
-        "shortGrowth": 8,
+        "shortGrowth": 23,
         "sameMusic": 265,
         "score": 8.8,
         "scoreUsers": 3,
-        "biliFavorites": 2649,
+        "biliFavorites": 2650,
         "biliCoins": 0
       },
       "audience": [
@@ -3052,97 +3052,97 @@
         {
           "ep": 1,
           "title": "第1话",
-          "heat": 61
+          "heat": 64
         },
         {
           "ep": 2,
           "title": "第2话",
-          "heat": 58
+          "heat": 56
         },
         {
           "ep": 3,
           "title": "第3话",
-          "heat": 60
+          "heat": 57
         },
         {
           "ep": 4,
           "title": "第4话",
-          "heat": 52
+          "heat": 56
         },
         {
           "ep": 5,
           "title": "第5话",
-          "heat": 46
+          "heat": 51
         },
         {
           "ep": 6,
           "title": "第6话",
-          "heat": 41
+          "heat": 42
         },
         {
           "ep": 7,
           "title": "第7话",
-          "heat": 37
+          "heat": 38
         },
         {
           "ep": 8,
           "title": "第8话",
-          "heat": 42
+          "heat": 43
         },
         {
           "ep": 9,
           "title": "第9话",
-          "heat": 43
+          "heat": 45
         },
         {
           "ep": 10,
           "title": "第10话",
-          "heat": 50
+          "heat": 54
         },
         {
           "ep": 11,
           "title": "第11话",
-          "heat": 59
+          "heat": 55
         },
         {
           "ep": 12,
           "title": "第12话",
-          "heat": 67
+          "heat": 69
         }
       ],
       "trend24h": [
-        45,
         46,
+        48,
         49,
-        50,
+        49,
         51,
         52,
-        56,
+        54,
         58,
-        61,
+        63,
         65,
         63,
-        64,
+        68,
         65,
         66,
-        66,
-        61,
+        63,
         62,
+        59,
         60,
-        58,
-        52,
-        52,
+        55,
+        55,
         50,
-        48,
-        45
+        51,
+        49,
+        47
       ],
       "trend7d": [
-        58,
-        59,
-        64,
+        62,
+        60,
         64,
         65,
-        68,
+        62,
+        64,
         65
       ],
       "ranks": {},
@@ -3159,7 +3159,7 @@
       "genres": [
         "日常",
         "治愈",
-        "搞笑"
+        "热血"
       ],
       "mainPlatform": "bilibili",
       "copyright": "多平台可观看",
@@ -3167,37 +3167,37 @@
       "copyrightNote": "已完结番剧二创环境相对宽松，仍建议避免大段无加工原片搬运。",
       "heatIndex": 66,
       "rankChange": "new",
-      "surge24h": 29,
-      "surge6h": 9,
+      "surge24h": 37,
+      "surge6h": 12,
       "surgeReason": "口碑持续发酵，Bangumi 8.7 分，\"P.A.WORKS、原创\" 相关讨论度高",
       "tags": [
         "日常",
         "治愈",
-        "搞笑"
+        "热血"
       ],
       "qualitySource": "全 24 话，主流平台 1080P",
       "metrics": {
-        "plays": 5413,
+        "plays": 5415,
         "playGrowth": 27,
         "danmaku": 433,
         "socialPosts": 1083,
         "socialViews": 16,
         "shortViews": 11,
-        "shortGrowth": 23,
+        "shortGrowth": 30,
         "sameMusic": 271,
         "score": 8.7,
         "scoreUsers": 2,
-        "biliFavorites": 2706,
+        "biliFavorites": 2707,
         "biliCoins": 0
       },
       "audience": [
         {
           "platform": "bilibili",
-          "score": 78
+          "score": 88
         },
         {
           "platform": "douyin",
-          "score": 72
+          "score": 85
         },
         {
           "platform": "weibo",
@@ -3246,17 +3246,17 @@
         {
           "ep": 1,
           "title": "第1话",
-          "heat": 61
+          "heat": 60
         },
         {
           "ep": 2,
           "title": "第2话",
-          "heat": 57
+          "heat": 62
         },
         {
           "ep": 3,
           "title": "第3话",
-          "heat": 62
+          "heat": 56
         },
         {
           "ep": 4,
@@ -3271,27 +3271,27 @@
         {
           "ep": 6,
           "title": "第6话",
-          "heat": 43
+          "heat": 40
         },
         {
           "ep": 7,
           "title": "第7话",
-          "heat": 37
+          "heat": 40
         },
         {
           "ep": 8,
           "title": "第8话",
-          "heat": 40
+          "heat": 44
         },
         {
           "ep": 9,
           "title": "第9话",
-          "heat": 44
+          "heat": 47
         },
         {
           "ep": 10,
           "title": "第10话",
-          "heat": 50
+          "heat": 52
         },
         {
           "ep": 11,
@@ -3301,40 +3301,40 @@
         {
           "ep": 12,
           "title": "第12话",
-          "heat": 63
+          "heat": 66
         }
       ],
       "trend24h": [
-        44,
         48,
-        46,
-        47,
+        45,
+        48,
+        50,
         51,
-        55,
-        55,
-        58,
+        52,
+        56,
+        57,
+        60,
         63,
-        63,
-        66,
-        68,
-        66,
+        64,
+        65,
         68,
         64,
+        65,
         62,
+        61,
         59,
-        57,
-        55,
-        55,
+        56,
         52,
+        50,
         48,
-        46,
-        47
+        48,
+        46
       ],
       "trend7d": [
-        60,
         61,
+        59,
         62,
-        63,
+        64,
         66,
         67,
         68
@@ -3361,8 +3361,8 @@
       "copyrightNote": "已完结番剧二创环境相对宽松，仍建议避免大段无加工原片搬运。",
       "heatIndex": 66,
       "rankChange": "new",
-      "surge24h": 9,
-      "surge6h": 4,
+      "surge24h": 5,
+      "surge6h": 2,
       "surgeReason": "口碑持续发酵，Bangumi 8.7 分，\"京阿尼、剧场版\" 相关讨论度高",
       "tags": [
         "校园",
@@ -3371,14 +3371,14 @@
       ],
       "qualitySource": "全 1 话，主流平台 1080P",
       "metrics": {
-        "plays": 4949,
+        "plays": 4951,
         "playGrowth": 25,
         "danmaku": 396,
         "socialPosts": 990,
         "socialViews": 15,
         "shortViews": 10,
-        "shortGrowth": 7,
-        "sameMusic": 247,
+        "shortGrowth": 4,
+        "sameMusic": 248,
         "score": 8.7,
         "scoreUsers": 3,
         "biliFavorites": 2475,
@@ -3440,43 +3440,43 @@
         {
           "ep": 1,
           "title": "第1话",
-          "heat": 65
+          "heat": 64
         }
       ],
       "trend24h": [
         45,
+        48,
+        46,
         47,
-        47,
-        50,
-        50,
-        53,
+        51,
+        54,
         55,
-        60,
-        63,
-        62,
-        66,
-        66,
+        59,
+        61,
+        61,
+        64,
         67,
         67,
+        67,
+        64,
         65,
-        62,
-        63,
-        58,
+        59,
+        57,
         58,
         52,
         51,
-        48,
-        46,
-        45
+        51,
+        47,
+        48
       ],
       "trend7d": [
-        61,
+        59,
+        59,
         60,
-        63,
-        66,
-        66,
-        68,
-        65
+        65,
+        64,
+        67,
+        70
       ],
       "ranks": {},
       "dataSource": "bangumi"
@@ -3500,8 +3500,8 @@
       "copyrightNote": "已完结番剧二创环境相对宽松，仍建议避免大段无加工原片搬运。",
       "heatIndex": 65,
       "rankChange": "new",
-      "surge24h": 19,
-      "surge6h": 7,
+      "surge24h": 30,
+      "surge6h": 9,
       "surgeReason": "口碑持续发酵，Bangumi 9.1 分，\"渡边信一郎、菅野洋子\" 相关讨论度高",
       "tags": [
         "科幻",
@@ -3510,17 +3510,17 @@
       ],
       "qualitySource": "全 26 话，主流平台 1080P",
       "metrics": {
-        "plays": 4685,
+        "plays": 4686,
         "playGrowth": 23,
         "danmaku": 375,
         "socialPosts": 937,
         "socialViews": 14,
         "shortViews": 9,
-        "shortGrowth": 15,
+        "shortGrowth": 24,
         "sameMusic": 234,
         "score": 9.1,
         "scoreUsers": 2,
-        "biliFavorites": 2342,
+        "biliFavorites": 2343,
         "biliCoins": 0
       },
       "audience": [
@@ -3552,7 +3552,7 @@
         },
         {
           "word": "星际牛仔",
-          "count": 65
+          "count": 64
         },
         {
           "word": "科幻",
@@ -3579,12 +3579,12 @@
         {
           "ep": 1,
           "title": "第1话",
-          "heat": 61
+          "heat": 60
         },
         {
           "ep": 2,
           "title": "第2话",
-          "heat": 59
+          "heat": 60
         },
         {
           "ep": 3,
@@ -3594,12 +3594,12 @@
         {
           "ep": 4,
           "title": "第4话",
-          "heat": 56
+          "heat": 55
         },
         {
           "ep": 5,
           "title": "第5话",
-          "heat": 48
+          "heat": 46
         },
         {
           "ep": 6,
@@ -3609,22 +3609,22 @@
         {
           "ep": 7,
           "title": "第7话",
-          "heat": 41
+          "heat": 37
         },
         {
           "ep": 8,
           "title": "第8话",
-          "heat": 41
+          "heat": 42
         },
         {
           "ep": 9,
           "title": "第9话",
-          "heat": 44
+          "heat": 43
         },
         {
           "ep": 10,
           "title": "第10话",
-          "heat": 49
+          "heat": 53
         },
         {
           "ep": 11,
@@ -3634,43 +3634,43 @@
         {
           "ep": 12,
           "title": "第12话",
-          "heat": 65
+          "heat": 67
         }
       ],
       "trend24h": [
         45,
-        47,
         48,
+        47,
         49,
-        50,
-        55,
+        49,
+        54,
         56,
-        57,
-        62,
-        62,
-        64,
+        59,
+        60,
+        60,
         63,
         65,
+        66,
+        67,
         65,
         62,
-        61,
-        61,
-        56,
+        59,
+        57,
         54,
         52,
-        52,
+        50,
         47,
-        46,
-        45
+        48,
+        46
       ],
       "trend7d": [
-        58,
-        61,
         60,
-        65,
+        61,
+        63,
+        62,
         64,
-        64,
-        65
+        66,
+        69
       ],
       "ranks": {},
       "dataSource": "bangumi"
@@ -3694,8 +3694,8 @@
       "copyrightNote": "已完结番剧二创环境相对宽松，仍建议避免大段无加工原片搬运。",
       "heatIndex": 63,
       "rankChange": "new",
-      "surge24h": 24,
-      "surge6h": 9,
+      "surge24h": 5,
+      "surge6h": 2,
       "surgeReason": "口碑持续发酵，Bangumi 8.7 分，\"进击的巨人、WITSTUDIO\" 相关讨论度高",
       "tags": [
         "热血",
@@ -3704,17 +3704,17 @@
       ],
       "qualitySource": "全 10 话，主流平台 1080P",
       "metrics": {
-        "plays": 4663,
+        "plays": 4665,
         "playGrowth": 23,
         "danmaku": 373,
         "socialPosts": 933,
         "socialViews": 14,
         "shortViews": 9,
-        "shortGrowth": 19,
+        "shortGrowth": 4,
         "sameMusic": 233,
         "score": 8.7,
         "scoreUsers": 2,
-        "biliFavorites": 2331,
+        "biliFavorites": 2332,
         "biliCoins": 0
       },
       "audience": [
@@ -3773,12 +3773,12 @@
         {
           "ep": 1,
           "title": "第1话",
-          "heat": 63
+          "heat": 59
         },
         {
           "ep": 2,
           "title": "第2话",
-          "heat": 59
+          "heat": 54
         },
         {
           "ep": 3,
@@ -3793,68 +3793,68 @@
         {
           "ep": 5,
           "title": "第5话",
-          "heat": 43
+          "heat": 41
         },
         {
           "ep": 6,
           "title": "第6话",
-          "heat": 35
+          "heat": 36
         },
         {
           "ep": 7,
           "title": "第7话",
-          "heat": 42
+          "heat": 40
         },
         {
           "ep": 8,
           "title": "第8话",
-          "heat": 46
+          "heat": 47
         },
         {
           "ep": 9,
           "title": "第9话",
-          "heat": 53
+          "heat": 54
         },
         {
           "ep": 10,
           "title": "第10话",
-          "heat": 66
+          "heat": 62
         }
       ],
       "trend24h": [
-        45,
         43,
         46,
-        45,
+        44,
+        48,
         49,
-        50,
         52,
         55,
-        57,
-        58,
-        63,
-        61,
+        55,
+        59,
+        59,
+        62,
+        62,
         63,
         62,
-        61,
-        58,
+        62,
         59,
-        56,
-        55,
+        59,
+        57,
+        53,
         52,
-        51,
-        47,
+        50,
         46,
-        43
+        47,
+        46
       ],
       "trend7d": [
-        56,
-        60,
+        55,
         59,
+        60,
         61,
-        64,
+        59,
         65,
-        65
+        66
       ],
       "ranks": {},
       "dataSource": "bangumi"
@@ -3888,7 +3888,7 @@
       ],
       "qualitySource": "全 2 话，主流平台 1080P",
       "metrics": {
-        "plays": 4186,
+        "plays": 4187,
         "playGrowth": 21,
         "danmaku": 335,
         "socialPosts": 837,
@@ -3898,7 +3898,7 @@
         "sameMusic": 209,
         "score": 8.8,
         "scoreUsers": 2,
-        "biliFavorites": 2093,
+        "biliFavorites": 2094,
         "biliCoins": 0
       },
       "audience": [
@@ -3950,55 +3950,55 @@
         },
         {
           "word": "1997",
-          "count": 28
+          "count": 29
         }
       ],
       "episodes": [
         {
           "ep": 1,
           "title": "第1话",
-          "heat": 59
+          "heat": 56
         },
         {
           "ep": 2,
           "title": "第2话",
-          "heat": 61
+          "heat": 63
         }
       ],
       "trend24h": [
-        43,
-        43,
-        44,
+        42,
+        40,
         44,
         45,
+        48,
         49,
-        50,
-        55,
+        53,
+        53,
         54,
-        57,
         58,
-        60,
-        59,
-        59,
-        60,
+        57,
+        61,
+        58,
+        61,
+        61,
         58,
         56,
-        53,
+        54,
+        52,
         50,
-        49,
         46,
-        44,
+        45,
         42,
-        44
+        41
       ],
       "trend7d": [
         55,
-        56,
-        58,
         57,
+        55,
         58,
-        62,
-        62
+        58,
+        58,
+        63
       ],
       "ranks": {},
       "dataSource": "bangumi"
@@ -4022,8 +4022,8 @@
       "copyrightNote": "连载新番版权方对二创管控较严，剪辑时避免完整集数搬运，建议控制单段素材在 30 秒内并加入个人解说/混剪。",
       "heatIndex": 53,
       "rankChange": "new",
-      "surge24h": 135,
-      "surge6h": 41,
+      "surge24h": 146,
+      "surge6h": 62,
       "surgeReason": "连载中剧情推进，\"ONEPIECE、海贼王\" 话题带动切片传播",
       "tags": [
         "热血",
@@ -4032,13 +4032,13 @@
       ],
       "qualitySource": "全 1155 话，主流平台 1080P",
       "metrics": {
-        "plays": 3533,
+        "plays": 3535,
         "playGrowth": 18,
         "danmaku": 283,
         "socialPosts": 707,
         "socialViews": 11,
         "shortViews": 7,
-        "shortGrowth": 108,
+        "shortGrowth": 117,
         "sameMusic": 177,
         "score": 8.3,
         "scoreUsers": 2,
@@ -4101,22 +4101,22 @@
         {
           "ep": 1,
           "title": "第1话",
-          "heat": 50
+          "heat": 52
         },
         {
           "ep": 2,
           "title": "第2话",
-          "heat": 49
+          "heat": 48
         },
         {
           "ep": 3,
           "title": "第3话",
-          "heat": 46
+          "heat": 50
         },
         {
           "ep": 4,
           "title": "第4话",
-          "heat": 46
+          "heat": 45
         },
         {
           "ep": 5,
@@ -4131,76 +4131,76 @@
         {
           "ep": 7,
           "title": "第7话",
-          "heat": 34
+          "heat": 30
         },
         {
           "ep": 8,
           "title": "第8话",
-          "heat": 35
+          "heat": 31
         },
         {
           "ep": 9,
           "title": "第9话",
-          "heat": 35
+          "heat": 36
         },
         {
           "ep": 10,
           "title": "第10话",
-          "heat": 39
+          "heat": 43
         },
         {
           "ep": 11,
           "title": "第11话",
-          "heat": 45
+          "heat": 46
         },
         {
           "ep": 12,
           "title": "第12话",
-          "heat": 51
+          "heat": 53
         }
       ],
       "trend24h": [
-        38,
         37,
+        37,
+        40,
         38,
-        41,
-        41,
-        41,
-        46,
-        45,
-        49,
-        52,
-        53,
+        42,
+        42,
+        47,
+        47,
+        50,
+        50,
         53,
         54,
+        55,
+        52,
         53,
-        50,
-        49,
-        48,
-        48,
+        51,
+        51,
+        47,
         46,
-        42,
-        40,
-        39,
-        39,
-        36
+        43,
+        43,
+        38,
+        37,
+        39
       ],
       "trend7d": [
+        46,
+        48,
         49,
-        51,
-        50,
-        50,
         53,
-        53,
-        52
+        54,
+        52,
+        57
       ],
       "ranks": {},
       "dataSource": "bangumi"
     },
     {
-      "id": "tencent_mzc00200yxnj6nj",
-      "title": "茶啊二中",
-      "titleEn": "茶啊二中",
+      "id": "tencent_mzc00200aaogpgh",
+      "title": "仙逆",
+      "titleEn": "仙逆",
       "cover": "",
       "color": "#NaNNaNNaN",
       "season": "腾讯热播",
@@ -4215,8 +4215,8 @@
       "copyrightNote": "腾讯独播内容，二创需注意版权风险，建议控制单段素材在 30 秒内",
       "heatIndex": 45,
       "rankChange": 0,
-      "surge24h": 39,
-      "surge6h": 15,
+      "surge24h": 32,
+      "surge6h": 20,
       "surgeReason": "腾讯视频热门国产动漫，播放量持续走高",
       "tags": [
         "国产",
@@ -4225,16 +4225,16 @@
       ],
       "qualitySource": "腾讯视频 1080P",
       "metrics": {
-        "plays": 48586,
-        "playGrowth": 972,
-        "danmaku": 243,
-        "socialPosts": 49,
-        "socialViews": 2429,
-        "shortViews": 1458,
-        "shortGrowth": 42,
-        "sameMusic": 97,
-        "score": 8.6,
-        "scoreUsers": 49,
+        "plays": 50780,
+        "playGrowth": 1016,
+        "danmaku": 254,
+        "socialPosts": 51,
+        "socialViews": 2539,
+        "shortViews": 1523,
+        "shortGrowth": 23,
+        "sameMusic": 102,
+        "score": 8.4,
+        "scoreUsers": 51,
         "biliFavorites": 0,
         "biliCoins": 0
       },
@@ -4274,108 +4274,108 @@
         {
           "ep": 1,
           "title": "第1话",
-          "heat": 64
+          "heat": 59
         },
         {
           "ep": 2,
           "title": "第2话",
-          "heat": 67
+          "heat": 88
         },
         {
           "ep": 3,
           "title": "第3话",
-          "heat": 52
+          "heat": 66
         },
         {
           "ep": 4,
           "title": "第4话",
-          "heat": 86
+          "heat": 55
         },
         {
           "ep": 5,
           "title": "第5话",
-          "heat": 69
+          "heat": 52
         },
         {
           "ep": 6,
           "title": "第6话",
-          "heat": 56
+          "heat": 51
         },
         {
           "ep": 7,
           "title": "第7话",
-          "heat": 51
+          "heat": 79
         },
         {
           "ep": 8,
           "title": "第8话",
-          "heat": 83
+          "heat": 86
         },
         {
           "ep": 9,
           "title": "第9话",
-          "heat": 63
+          "heat": 54
         },
         {
           "ep": 10,
           "title": "第10话",
-          "heat": 67
+          "heat": 74
         },
         {
           "ep": 11,
           "title": "第11话",
-          "heat": 76
+          "heat": 86
         },
         {
           "ep": 12,
           "title": "第12话",
-          "heat": 60
+          "heat": 57
         }
       ],
       "trend24h": [
-        47,
-        31,
-        33,
-        59,
-        33,
-        42,
-        45,
-        49,
-        34,
-        39,
-        59,
-        52,
-        39,
-        33,
-        34,
-        43,
+        30,
         50,
-        49,
-        31,
-        52,
         57,
-        43,
+        32,
+        33,
+        36,
+        48,
+        35,
+        37,
+        37,
+        31,
+        58,
+        41,
+        31,
+        33,
+        49,
+        41,
+        55,
+        31,
+        34,
+        47,
         45,
-        42
+        33,
+        55
       ],
       "trend7d": [
-        53,
-        57,
-        62,
-        61,
-        60,
+        65,
+        43,
         44,
-        70
+        52,
+        52,
+        66,
+        66
       ],
       "ranks": {},
-      "tencentRank": 65,
-      "tencentCid": "mzc00200yxnj6nj",
+      "tencentRank": 50,
+      "tencentCid": "mzc00200aaogpgh",
       "dataSource": "tencent"
     },
     {
-      "id": "tencent_mzc00200z1a2b3c",
-      "title": "画江湖之不良人",
-      "titleEn": "画江湖之不良人",
+      "id": "tencent_mzc00200yxnj6nj",
+      "title": "茶啊二中",
+      "titleEn": "茶啊二中",
       "cover": "",
       "color": "#NaNNaNNaN",
       "season": "腾讯热播",
@@ -4390,8 +4390,8 @@
       "copyrightNote": "腾讯独播内容，二创需注意版权风险，建议控制单段素材在 30 秒内",
       "heatIndex": 44,
       "rankChange": 0,
-      "surge24h": 25,
-      "surge6h": 14,
+      "surge24h": 12,
+      "surge6h": 8,
       "surgeReason": "腾讯视频热门国产动漫，播放量持续走高",
       "tags": [
         "国产",
@@ -4400,15 +4400,190 @@
       ],
       "qualitySource": "腾讯视频 1080P",
       "metrics": {
-        "plays": 32701,
-        "playGrowth": 654,
-        "danmaku": 164,
+        "plays": 16860,
+        "playGrowth": 337,
+        "danmaku": 84,
+        "socialPosts": 17,
+        "socialViews": 843,
+        "shortViews": 506,
+        "shortGrowth": 37,
+        "sameMusic": 34,
+        "score": 8.5,
+        "scoreUsers": 17,
+        "biliFavorites": 0,
+        "biliCoins": 0
+      },
+      "audience": [
+        {
+          "platform": "tencent",
+          "score": 90
+        },
+        {
+          "platform": "douyin",
+          "score": 70
+        },
+        {
+          "platform": "weibo",
+          "score": 50
+        },
+        {
+          "platform": "xiaohongshu",
+          "score": 40
+        }
+      ],
+      "hotWords": [
+        {
+          "word": "国产",
+          "count": 80
+        },
+        {
+          "word": "玄幻",
+          "count": 70
+        },
+        {
+          "word": "热血",
+          "count": 60
+        }
+      ],
+      "episodes": [
+        {
+          "ep": 1,
+          "title": "第1话",
+          "heat": 51
+        },
+        {
+          "ep": 2,
+          "title": "第2话",
+          "heat": 76
+        },
+        {
+          "ep": 3,
+          "title": "第3话",
+          "heat": 89
+        },
+        {
+          "ep": 4,
+          "title": "第4话",
+          "heat": 86
+        },
+        {
+          "ep": 5,
+          "title": "第5话",
+          "heat": 71
+        },
+        {
+          "ep": 6,
+          "title": "第6话",
+          "heat": 52
+        },
+        {
+          "ep": 7,
+          "title": "第7话",
+          "heat": 51
+        },
+        {
+          "ep": 8,
+          "title": "第8话",
+          "heat": 77
+        },
+        {
+          "ep": 9,
+          "title": "第9话",
+          "heat": 67
+        },
+        {
+          "ep": 10,
+          "title": "第10话",
+          "heat": 66
+        },
+        {
+          "ep": 11,
+          "title": "第11话",
+          "heat": 83
+        },
+        {
+          "ep": 12,
+          "title": "第12话",
+          "heat": 66
+        }
+      ],
+      "trend24h": [
+        42,
+        38,
+        45,
+        52,
+        45,
+        41,
+        49,
+        51,
+        45,
+        58,
+        43,
+        40,
+        42,
+        47,
+        50,
+        56,
+        47,
+        33,
+        34,
+        31,
+        42,
+        45,
+        41,
+        58
+      ],
+      "trend7d": [
+        64,
+        55,
+        70,
+        53,
+        64,
+        63,
+        40
+      ],
+      "ranks": {},
+      "tencentRank": 65,
+      "tencentCid": "mzc00200yxnj6nj",
+      "dataSource": "tencent"
+    },
+    {
+      "id": "tencent_mzc00200d4s7f8a",
+      "title": "斗罗大陆",
+      "titleEn": "斗罗大陆",
+      "cover": "",
+      "color": "#NaNNaNNaN",
+      "season": "腾讯热播",
+      "status": "ongoing",
+      "genres": [
+        "国产动画",
+        "玄幻"
+      ],
+      "mainPlatform": "tencent",
+      "copyright": "腾讯独播",
+      "copyrightRisk": "high",
+      "copyrightNote": "腾讯独播内容，二创需注意版权风险，建议控制单段素材在 30 秒内",
+      "heatIndex": 44,
+      "rankChange": 0,
+      "surge24h": 22,
+      "surge6h": 13,
+      "surgeReason": "腾讯视频热门国产动漫，播放量持续走高",
+      "tags": [
+        "国产",
+        "玄幻",
+        "热血"
+      ],
+      "qualitySource": "腾讯视频 1080P",
+      "metrics": {
+        "plays": 33235,
+        "playGrowth": 665,
+        "danmaku": 166,
         "socialPosts": 33,
-        "socialViews": 1635,
-        "shortViews": 981,
-        "shortGrowth": 54,
-        "sameMusic": 65,
-        "score": 7.3,
+        "socialViews": 1662,
+        "shortViews": 997,
+        "shortGrowth": 22,
+        "sameMusic": 66,
+        "score": 7.7,
         "scoreUsers": 33,
         "biliFavorites": 0,
         "biliCoins": 0
@@ -4449,108 +4624,283 @@
         {
           "ep": 1,
           "title": "第1话",
-          "heat": 73
+          "heat": 78
         },
         {
           "ep": 2,
           "title": "第2话",
-          "heat": 75
+          "heat": 85
         },
         {
           "ep": 3,
           "title": "第3话",
-          "heat": 89
+          "heat": 73
         },
         {
           "ep": 4,
           "title": "第4话",
-          "heat": 62
+          "heat": 79
         },
         {
           "ep": 5,
           "title": "第5话",
-          "heat": 89
+          "heat": 63
         },
         {
           "ep": 6,
           "title": "第6话",
-          "heat": 58
+          "heat": 77
         },
         {
           "ep": 7,
           "title": "第7话",
-          "heat": 62
+          "heat": 75
         },
         {
           "ep": 8,
           "title": "第8话",
-          "heat": 80
+          "heat": 68
         },
         {
           "ep": 9,
           "title": "第9话",
-          "heat": 50
+          "heat": 78
         },
         {
           "ep": 10,
           "title": "第10话",
-          "heat": 75
+          "heat": 63
         },
         {
           "ep": 11,
           "title": "第11话",
-          "heat": 74
+          "heat": 89
         },
         {
           "ep": 12,
           "title": "第12话",
-          "heat": 56
+          "heat": 60
         }
       ],
       "trend24h": [
-        49,
-        46,
-        52,
-        46,
-        44,
-        38,
-        31,
-        52,
-        35,
-        53,
-        36,
-        37,
-        45,
-        32,
-        54,
-        46,
-        57,
-        36,
-        56,
-        35,
         40,
-        42,
+        38,
+        57,
+        56,
+        49,
+        34,
+        41,
+        40,
+        58,
+        59,
+        49,
+        44,
+        31,
+        49,
+        31,
+        35,
+        31,
+        39,
+        48,
+        31,
         45,
-        41
+        52,
+        46,
+        59
       ],
       "trend7d": [
+        50,
+        54,
+        63,
         52,
-        47,
-        48,
         58,
-        70,
-        46,
-        42
+        67,
+        52
       ],
       "ranks": {},
-      "tencentRank": 60,
-      "tencentCid": "mzc00200z1a2b3c",
+      "tencentRank": 56,
+      "tencentCid": "mzc00200d4s7f8a",
       "dataSource": "tencent"
     },
     {
-      "id": "tencent_mzc00200h7i8j9k",
-      "title": "凡人修仙传",
-      "titleEn": "凡人修仙传",
+      "id": "tencent_mzc002006dr3j4d",
+      "title": "完美世界",
+      "titleEn": "完美世界",
+      "cover": "",
+      "color": "#NaNNaNNaN",
+      "season": "腾讯热播",
+      "status": "ongoing",
+      "genres": [
+        "国产动画",
+        "玄幻"
+      ],
+      "mainPlatform": "tencent",
+      "copyright": "腾讯独播",
+      "copyrightRisk": "high",
+      "copyrightNote": "腾讯独播内容，二创需注意版权风险，建议控制单段素材在 30 秒内",
+      "heatIndex": 44,
+      "rankChange": 0,
+      "surge24h": 27,
+      "surge6h": 17,
+      "surgeReason": "腾讯视频热门国产动漫，播放量持续走高",
+      "tags": [
+        "国产",
+        "玄幻",
+        "热血"
+      ],
+      "qualitySource": "腾讯视频 1080P",
+      "metrics": {
+        "plays": 36112,
+        "playGrowth": 722,
+        "danmaku": 181,
+        "socialPosts": 36,
+        "socialViews": 1806,
+        "shortViews": 1083,
+        "shortGrowth": 31,
+        "sameMusic": 72,
+        "score": 8.8,
+        "scoreUsers": 36,
+        "biliFavorites": 0,
+        "biliCoins": 0
+      },
+      "audience": [
+        {
+          "platform": "tencent",
+          "score": 90
+        },
+        {
+          "platform": "douyin",
+          "score": 70
+        },
+        {
+          "platform": "weibo",
+          "score": 50
+        },
+        {
+          "platform": "xiaohongshu",
+          "score": 40
+        }
+      ],
+      "hotWords": [
+        {
+          "word": "国产",
+          "count": 80
+        },
+        {
+          "word": "玄幻",
+          "count": 70
+        },
+        {
+          "word": "热血",
+          "count": 60
+        }
+      ],
+      "episodes": [
+        {
+          "ep": 1,
+          "title": "第1话",
+          "heat": 70
+        },
+        {
+          "ep": 2,
+          "title": "第2话",
+          "heat": 61
+        },
+        {
+          "ep": 3,
+          "title": "第3话",
+          "heat": 87
+        },
+        {
+          "ep": 4,
+          "title": "第4话",
+          "heat": 64
+        },
+        {
+          "ep": 5,
+          "title": "第5话",
+          "heat": 88
+        },
+        {
+          "ep": 6,
+          "title": "第6话",
+          "heat": 62
+        },
+        {
+          "ep": 7,
+          "title": "第7话",
+          "heat": 82
+        },
+        {
+          "ep": 8,
+          "title": "第8话",
+          "heat": 84
+        },
+        {
+          "ep": 9,
+          "title": "第9话",
+          "heat": 78
+        },
+        {
+          "ep": 10,
+          "title": "第10话",
+          "heat": 89
+        },
+        {
+          "ep": 11,
+          "title": "第11话",
+          "heat": 61
+        },
+        {
+          "ep": 12,
+          "title": "第12话",
+          "heat": 86
+        }
+      ],
+      "trend24h": [
+        52,
+        37,
+        44,
+        33,
+        48,
+        35,
+        54,
+        32,
+        60,
+        55,
+        31,
+        39,
+        31,
+        38,
+        57,
+        47,
+        33,
+        35,
+        51,
+        47,
+        45,
+        41,
+        45,
+        43
+      ],
+      "trend7d": [
+        43,
+        62,
+        55,
+        49,
+        59,
+        52,
+        42
+      ],
+      "ranks": {},
+      "tencentRank": 6,
+      "tencentCid": "mcv8hkc8zk8lnov",
+      "dataSource": "tencent"
+    },
+    {
+      "id": "tencent_mzc00200z1a2b3c",
+      "title": "画江湖之不良人",
+      "titleEn": "画江湖之不良人",
       "cover": "",
       "color": "#NaNNaNNaN",
       "season": "腾讯热播",
@@ -4565,8 +4915,8 @@
       "copyrightNote": "腾讯独播内容，二创需注意版权风险，建议控制单段素材在 30 秒内",
       "heatIndex": 43,
       "rankChange": 0,
-      "surge24h": 29,
-      "surge6h": 6,
+      "surge24h": 19,
+      "surge6h": 10,
       "surgeReason": "腾讯视频热门国产动漫，播放量持续走高",
       "tags": [
         "国产",
@@ -4575,16 +4925,16 @@
       ],
       "qualitySource": "腾讯视频 1080P",
       "metrics": {
-        "plays": 14179,
-        "playGrowth": 284,
-        "danmaku": 71,
-        "socialPosts": 14,
-        "socialViews": 709,
-        "shortViews": 425,
-        "shortGrowth": 50,
-        "sameMusic": 28,
-        "score": 8.8,
-        "scoreUsers": 14,
+        "plays": 34763,
+        "playGrowth": 695,
+        "danmaku": 174,
+        "socialPosts": 35,
+        "socialViews": 1738,
+        "shortViews": 1043,
+        "shortGrowth": 30,
+        "sameMusic": 70,
+        "score": 7.5,
+        "scoreUsers": 35,
         "biliFavorites": 0,
         "biliCoins": 0
       },
@@ -4624,402 +4974,52 @@
         {
           "ep": 1,
           "title": "第1话",
-          "heat": 64
-        },
-        {
-          "ep": 2,
-          "title": "第2话",
-          "heat": 71
-        },
-        {
-          "ep": 3,
-          "title": "第3话",
-          "heat": 83
-        },
-        {
-          "ep": 4,
-          "title": "第4话",
-          "heat": 87
-        },
-        {
-          "ep": 5,
-          "title": "第5话",
-          "heat": 53
-        },
-        {
-          "ep": 6,
-          "title": "第6话",
-          "heat": 76
-        },
-        {
-          "ep": 7,
-          "title": "第7话",
-          "heat": 67
-        },
-        {
-          "ep": 8,
-          "title": "第8话",
-          "heat": 57
-        },
-        {
-          "ep": 9,
-          "title": "第9话",
-          "heat": 82
-        },
-        {
-          "ep": 10,
-          "title": "第10话",
-          "heat": 83
-        },
-        {
-          "ep": 11,
-          "title": "第11话",
-          "heat": 62
-        },
-        {
-          "ep": 12,
-          "title": "第12话",
-          "heat": 85
-        }
-      ],
-      "trend24h": [
-        42,
-        47,
-        30,
-        53,
-        47,
-        56,
-        53,
-        57,
-        42,
-        37,
-        44,
-        52,
-        52,
-        44,
-        33,
-        40,
-        40,
-        41,
-        59,
-        52,
-        35,
-        53,
-        53,
-        33
-      ],
-      "trend7d": [
-        52,
-        42,
-        40,
-        60,
-        52,
-        54,
-        41
-      ],
-      "ranks": {},
-      "tencentRank": 62,
-      "tencentCid": "mzc00200h7i8j9k",
-      "dataSource": "tencent"
-    },
-    {
-      "id": "tencent_mzc00200j3k9l2m",
-      "title": "狐妖小红娘",
-      "titleEn": "狐妖小红娘",
-      "cover": "",
-      "color": "#NaNNaNNaN",
-      "season": "腾讯热播",
-      "status": "ongoing",
-      "genres": [
-        "国产动画",
-        "玄幻"
-      ],
-      "mainPlatform": "tencent",
-      "copyright": "腾讯独播",
-      "copyrightRisk": "high",
-      "copyrightNote": "腾讯独播内容，二创需注意版权风险，建议控制单段素材在 30 秒内",
-      "heatIndex": 42,
-      "rankChange": 0,
-      "surge24h": 38,
-      "surge6h": 6,
-      "surgeReason": "腾讯视频热门国产动漫，播放量持续走高",
-      "tags": [
-        "国产",
-        "玄幻",
-        "热血"
-      ],
-      "qualitySource": "腾讯视频 1080P",
-      "metrics": {
-        "plays": 14650,
-        "playGrowth": 293,
-        "danmaku": 73,
-        "socialPosts": 15,
-        "socialViews": 733,
-        "shortViews": 440,
-        "shortGrowth": 28,
-        "sameMusic": 29,
-        "score": 7.1,
-        "scoreUsers": 15,
-        "biliFavorites": 0,
-        "biliCoins": 0
-      },
-      "audience": [
-        {
-          "platform": "tencent",
-          "score": 90
-        },
-        {
-          "platform": "douyin",
-          "score": 70
-        },
-        {
-          "platform": "weibo",
-          "score": 50
-        },
-        {
-          "platform": "xiaohongshu",
-          "score": 40
-        }
-      ],
-      "hotWords": [
-        {
-          "word": "国产",
-          "count": 80
-        },
-        {
-          "word": "玄幻",
-          "count": 70
-        },
-        {
-          "word": "热血",
-          "count": 60
-        }
-      ],
-      "episodes": [
-        {
-          "ep": 1,
-          "title": "第1话",
-          "heat": 72
-        },
-        {
-          "ep": 2,
-          "title": "第2话",
-          "heat": 63
-        },
-        {
-          "ep": 3,
-          "title": "第3话",
-          "heat": 84
-        },
-        {
-          "ep": 4,
-          "title": "第4话",
-          "heat": 57
-        },
-        {
-          "ep": 5,
-          "title": "第5话",
-          "heat": 82
-        },
-        {
-          "ep": 6,
-          "title": "第6话",
-          "heat": 86
-        },
-        {
-          "ep": 7,
-          "title": "第7话",
-          "heat": 61
-        },
-        {
-          "ep": 8,
-          "title": "第8话",
-          "heat": 77
-        },
-        {
-          "ep": 9,
-          "title": "第9话",
-          "heat": 88
-        },
-        {
-          "ep": 10,
-          "title": "第10话",
-          "heat": 70
-        },
-        {
-          "ep": 11,
-          "title": "第11话",
-          "heat": 65
-        },
-        {
-          "ep": 12,
-          "title": "第12话",
-          "heat": 57
-        }
-      ],
-      "trend24h": [
-        44,
-        48,
-        38,
-        33,
-        58,
-        57,
-        36,
-        44,
-        37,
-        50,
-        46,
-        42,
-        54,
-        40,
-        37,
-        51,
-        60,
-        52,
-        51,
-        41,
-        35,
-        40,
-        60,
-        55
-      ],
-      "trend7d": [
-        66,
-        69,
-        57,
-        53,
-        50,
-        55,
-        48
-      ],
-      "ranks": {},
-      "tencentRank": 57,
-      "tencentCid": "mzc00200j3k9l2m",
-      "dataSource": "tencent"
-    },
-    {
-      "id": "tencent_mzc00200g56rl3u",
-      "title": "斗破苍穹",
-      "titleEn": "斗破苍穹",
-      "cover": "",
-      "color": "#NaNNaNNaN",
-      "season": "腾讯热播",
-      "status": "ongoing",
-      "genres": [
-        "国产动画",
-        "玄幻"
-      ],
-      "mainPlatform": "tencent",
-      "copyright": "腾讯独播",
-      "copyrightRisk": "high",
-      "copyrightNote": "腾讯独播内容，二创需注意版权风险，建议控制单段素材在 30 秒内",
-      "heatIndex": 42,
-      "rankChange": 0,
-      "surge24h": 37,
-      "surge6h": 16,
-      "surgeReason": "腾讯视频热门国产动漫，播放量持续走高",
-      "tags": [
-        "国产",
-        "玄幻",
-        "热血"
-      ],
-      "qualitySource": "腾讯视频 1080P",
-      "metrics": {
-        "plays": 43240,
-        "playGrowth": 865,
-        "danmaku": 216,
-        "socialPosts": 43,
-        "socialViews": 2162,
-        "shortViews": 1297,
-        "shortGrowth": 42,
-        "sameMusic": 86,
-        "score": 8.3,
-        "scoreUsers": 43,
-        "biliFavorites": 0,
-        "biliCoins": 0
-      },
-      "audience": [
-        {
-          "platform": "tencent",
-          "score": 90
-        },
-        {
-          "platform": "douyin",
-          "score": 70
-        },
-        {
-          "platform": "weibo",
-          "score": 50
-        },
-        {
-          "platform": "xiaohongshu",
-          "score": 40
-        }
-      ],
-      "hotWords": [
-        {
-          "word": "国产",
-          "count": 80
-        },
-        {
-          "word": "玄幻",
-          "count": 70
-        },
-        {
-          "word": "热血",
-          "count": 60
-        }
-      ],
-      "episodes": [
-        {
-          "ep": 1,
-          "title": "第1话",
-          "heat": 70
-        },
-        {
-          "ep": 2,
-          "title": "第2话",
-          "heat": 68
-        },
-        {
-          "ep": 3,
-          "title": "第3话",
-          "heat": 90
-        },
-        {
-          "ep": 4,
-          "title": "第4话",
-          "heat": 52
-        },
-        {
-          "ep": 5,
-          "title": "第5话",
-          "heat": 82
-        },
-        {
-          "ep": 6,
-          "title": "第6话",
           "heat": 59
         },
         {
+          "ep": 2,
+          "title": "第2话",
+          "heat": 59
+        },
+        {
+          "ep": 3,
+          "title": "第3话",
+          "heat": 52
+        },
+        {
+          "ep": 4,
+          "title": "第4话",
+          "heat": 76
+        },
+        {
+          "ep": 5,
+          "title": "第5话",
+          "heat": 72
+        },
+        {
+          "ep": 6,
+          "title": "第6话",
+          "heat": 58
+        },
+        {
           "ep": 7,
           "title": "第7话",
-          "heat": 58
+          "heat": 70
         },
         {
           "ep": 8,
           "title": "第8话",
-          "heat": 71
+          "heat": 84
         },
         {
           "ep": 9,
           "title": "第9话",
-          "heat": 53
+          "heat": 85
         },
         {
           "ep": 10,
           "title": "第10话",
-          "heat": 55
+          "heat": 90
         },
         {
           "ep": 11,
@@ -5029,47 +5029,47 @@
         {
           "ep": 12,
           "title": "第12话",
-          "heat": 57
+          "heat": 71
         }
       ],
       "trend24h": [
-        34,
-        48,
-        34,
-        34,
-        46,
-        47,
-        52,
-        53,
-        36,
-        46,
-        31,
-        57,
-        56,
-        51,
-        47,
-        45,
-        59,
-        51,
-        53,
+        38,
+        32,
         40,
-        42,
+        49,
+        39,
+        35,
+        41,
         31,
+        50,
+        43,
         47,
-        32
+        44,
+        44,
+        59,
+        34,
+        59,
+        57,
+        36,
+        51,
+        36,
+        43,
+        52,
+        35,
+        30
       ],
       "trend7d": [
-        51,
-        45,
-        69,
-        47,
+        41,
+        61,
+        61,
         57,
-        59,
-        63
+        41,
+        41,
+        53
       ],
       "ranks": {},
-      "tencentRank": 51,
-      "tencentCid": "mzc00200g56rl3u",
+      "tencentRank": 60,
+      "tencentCid": "mzc00200z1a2b3c",
       "dataSource": "tencent"
     }
   ]
